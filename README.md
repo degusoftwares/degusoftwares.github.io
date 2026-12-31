@@ -1,2 +1,2 @@
 # Degu Softwares
-[Visit our DeguOS](https://DeguOS.cc.cd)
+[Visit our DeguOS Website](https://DeguOS.cc.cd)
